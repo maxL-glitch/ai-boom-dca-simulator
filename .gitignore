@@ -1,0 +1,9 @@
+# Java compiled bytecode
+*.class
+
+# R session artifacts
+.RData
+.Rhistory
+
+# OS
+.DS_Store
